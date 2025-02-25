@@ -1,18 +1,47 @@
 # Multispectral Texture Synthesis Using RGB Convolutionnal Neural Networks
 
-
 [![arxiv](https://img.shields.io/badge/arxiv-2410.16019-brightgreen)](https://arxiv.org/abs/2410.16019) [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
 Official PyTorch implementation for the paper *Multispectral Texture Synthesis Using RGB Convolutionnal Neural Networks*
+
+### Environment, dependencies and installation
+
+Dependencies, libraries and versions are given in the `pyproject.toml` file.
+Straightforward installation can be done using poetry : 
+```
+git clone
+cd textureCNN
+poetry install
+```
+
+If poetry is not installed it can be done with pipx:
+```
+pipx install poetry
+```
+
+### Data
+#### HyTexiLa
+
+The HyTexiLa dataset used in the paper can be downloaded following the instructions given [here](https://color.univ-lille.fr/datasets)
+
+#### Color palettes
+Exemples of natural texture images that served as color palette in the paper can be downloaded with the following CLIs: 
+```
+texture_imgnames=("bois.png" "briques.png" "mur.png" "tissu.png" "nuages.png" "pebbles.jpg" "wall1003.png")
+
+for fname in "${texture_imgnames[@]}"; do
+    wget -c "https://raw.githubusercontent.com/storimaging/Images/main/Textures/$fname""
+done
+```
 
 ### Synthesis
 
 Perform exemplar texture synthesis to generate synthetic image and checkpoints that can be found in the wanted logging directory ```log.logroot\img_name```.
 ```
-python texturecnn/synthesis.py --config_path config/synthesis.yaml
+poetry run python texturecnn/synthesis.py --config_path config/synthesis.yaml
 ```
 
-Synthesis parameters can be specified in the config .yaml file or using CLI.
+Synthesis parameters can be specified in the config ```.yaml``` file or using CLI.
 ```
 Options:
   CNN Texture Synthesis options
@@ -53,10 +82,10 @@ LogOptions ['log']:
 
 Evaluate texture synthesis to generate a ```metrics.yaml``` file in the logging directory of the image. It contains the specified metrics and additional metadata (date and computation time).
 ```
-python texturecnn/metrics.py --config_path config/metrics.yaml
+poetry run python texturecnn/metrics.py --config_path config/metrics.yaml
 ```
 
-Metrics parameters can be specified in the config .yaml file or using CLI.
+Metrics parameters can be specified in the config ```.yaml``` file or using CLI.
 ```
 MetricsOptions:
   Texture synthesis metrics options
@@ -90,7 +119,7 @@ ModelOptions ['model']:
 ```
 ### Acknowledgments
 This work was co-financed by ONERA and Agence Innovation Défense (AID).
-The implementation of the style loss from Gatys et al. was adapted from (https://storimaging.github.io/notebooksImageGeneration/).
+The implementation of the style loss and the synthesis algorithm from [Gatys et al.](https://arxiv.org/abs/1505.07376) was adapted from [here](https://storimaging.github.io/notebooksImageGeneration/).
 
 ### License
 This work is under the CC-BY-NC-4.0 license.
