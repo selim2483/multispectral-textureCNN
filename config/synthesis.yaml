@@ -1,0 +1,11 @@
+imgs: /scratchm/sollivie/datasets/hytexila/torch
+source: hytexila
+bands: [5,18,32,45,55,65,95,122,149,176]
+nsteps: 500
+transforms:
+  - /scratchm/sollivie/datasets/hytexila/pca2.pth
+  - /scratchm/sollivie/datasets/DeepTextures/wall1003.png
+model: 
+  architecture: vgg19
+log:
+  logroot: /scratchm/sollivie/textureCNN/runs/hytexila_pca_pebbles

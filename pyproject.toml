@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "texturecnn"
+version = "0.1.0"
+description = ""
+authors = ["Sélim Ollivier <selim.ollivier@onera.fr>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.10"
+torch = {version = "^2.5.1+cu118", source = "pytorch-gpu"}
+torchvision = {version = "^0.20.1+cu118", source = "pytorch-gpu"}
+torchaudio = {version = "^2.5.1+cu118", source = "pytorch-gpu"}
+pyrallis = "^0.3.1"
+rich = "^13.9.4"
+pillow = "^11.1.0"
+tensorboard = "^2.18.0"
+matplotlib = "^3.10.0"
+
+
+[[tool.poetry.source]]
+name = "pytorch-gpu"
+url = "https://download.pytorch.org/whl/cu118"
+priority = "explicit"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

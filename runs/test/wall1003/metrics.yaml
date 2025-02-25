@@ -1,0 +1,80 @@
+color_statistics:
+  date: '2025-02-19 18:05:45'
+  timestamp: 1739984745.0842662
+  total_time: 0.001268625259399414
+  total_time_str: 0s
+  value:
+    RX: 0.005470671691000462
+    covariance: 0.012658386491239071
+    mean: 0.0018330749589949846
+common_pixels:
+  date: '2025-02-19 18:05:45'
+  timestamp: 1739984745.0177233
+  total_time: 0.0002865791320800781
+  total_time_str: 0s
+  value: 1
+gradients_distance:
+  date: '2025-02-19 18:05:45'
+  timestamp: 1739984745.097715
+  total_time: 0.01690530776977539
+  total_time_str: 0s
+  value:
+    dmag:
+      band_0: 17.02332305908203
+      band_1: 27.444190979003906
+      band_2: 55.60956573486328
+      swd: 36.05672836303711
+    dx:
+      band_0: 10.993048667907715
+      band_1: 17.786447525024414
+      band_2: 37.44269561767578
+      swd: 28.29730224609375
+    dy:
+      band_0: 13.595905303955078
+      band_1: 21.565107345581055
+      band_2: 41.963401794433594
+      swd: 28.24543571472168
+histograms:
+  date: '2025-02-19 18:05:45'
+  timestamp: 1739984745.0783553
+  total_time: 0.00586390495300293
+  total_time_str: 0s
+  value:
+    band_0: 3.2942140102386475
+    band_1: 4.20407247543335
+    band_2: 9.779256820678711
+    swd: 8.027864456176758
+spectral_radial_distance:
+  date: '2025-02-19 18:05:45'
+  timestamp: 1739984745.085572
+  total_time: 0.012075662612915039
+  total_time_str: 0s
+  value:
+    band_0: 344.05076152632364
+    band_1: 387.08279072015216
+    band_2: 479.52648230880015
+    mean: 403.55334485175865
+style_distance:
+  date: '2025-02-19 18:05:45'
+  timestamp: 1739984745.0180666
+  total_time: 0.060193538665771484
+  total_time_str: 0s
+  value:
+    covariance_0: 2.310744524002075
+    covariance_1: 1.636193037033081
+    covariance_2: 26.488834381103516
+    covariance_3: 648.2650146484375
+    covariance_4: 79.91184997558594
+    covariance_total: 0.003845973638817668
+    gram_0: 0.0
+    gram_1: 0.0
+    gram_2: 0.0
+    gram_3: 0.0
+    gram_4: 2.802596928649634e-45
+    gram_total: 0.0
+    mean_0: 0.016469871625304222
+    mean_1: 0.006349124945700169
+    mean_2: 0.0068681491538882256
+    mean_3: 0.015482276678085327
+    mean_4: 2.1541573005379178e-06
+    mean_total: 4.57235273643164e-06

@@ -1,0 +1,42 @@
+bands:
+- 5
+- 18
+- 32
+- 45
+- 55
+- 65
+- 95
+- 122
+- 149
+- 176
+bstyle: 1
+imgs: /scratchm/sollivie/datasets/hytexila/torch
+log:
+  loginterval: 1
+  logname: textile_15
+  logroot: /scratchm/sollivie/textureCNN/runs/hytexila_pca_pebbles
+lossmag: 1.0
+lr: 1.0
+model:
+  architecture: vgg19
+  layers:
+  - 1
+  - 6
+  - 11
+  - 20
+  - 29
+  layers_weights:
+  - 0.000244140625
+  - 6.103515625e-05
+  - 1.52587890625e-05
+  - 3.814697265625e-06
+  - 3.814697265625e-06
+  weights: imagenet
+noisemag: 0.1
+nsteps: 10
+nstyle: 1
+resolution: null
+source: hytexila
+transforms:
+- /scratchm/sollivie/datasets/hytexila/pca2.pth
+- /scratchm/sollivie/datasets/DeepTextures/wall1003.png

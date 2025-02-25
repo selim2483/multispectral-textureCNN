@@ -1,0 +1,27 @@
+root: /scratchm/sollivie/textureCNN/runs/hytexila_pca_pebbles
+seed: 0
+overwrite: False
+metrics:
+  - style_distance
+  - style_distance_stochastic
+  - style_distance_projected
+  - histograms
+  - color_statistics
+  - spectral_radial_distance
+  - gradients_distance
+projections:
+  pca: /scratchm/sollivie/datasets/hytexila/pca2.pth
+transforms:
+  raw: none
+  rgb: [5,3,1]
+fstyle: 
+  - mean
+  - gramm
+  - covariance
+bstyle: 1
+nspectre: 10
+bspectre: 10
+nhist: 10
+bhist: 10
+ngrad: 10
+bgrad: 10

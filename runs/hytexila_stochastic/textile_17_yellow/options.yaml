@@ -1,0 +1,41 @@
+bands:
+- 5
+- 18
+- 32
+- 45
+- 55
+- 65
+- 95
+- 122
+- 149
+- 176
+bstyle: 1
+imgs: /scratchm/sollivie/datasets/hytexila/torch
+log:
+  loginterval: 1
+  logname: textile_17_yellow
+  logroot: /scratchm/sollivie/textureCNN/runs/hytexila_stochastic
+lossmag: 1000000000.0
+lr: 1.0
+model:
+  architecture: vgg19
+  layers:
+  - 1
+  - 6
+  - 11
+  - 20
+  - 29
+  layers_weights:
+  - 244140.625
+  - 61035.15625
+  - 15258.7890625
+  - 3814.697265625
+  - 3814.697265625
+  weights: imagenet
+noisemag: 0.1
+nsteps: 10
+nstyle: 1
+resolution: null
+source: hytexila
+transforms:
+- stochastic
