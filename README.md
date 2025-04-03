@@ -9,8 +9,8 @@ Official PyTorch implementation for the paper *Multispectral Texture Synthesis U
 Dependencies, libraries and versions are given in the `pyproject.toml` file.
 Straightforward installation can be done using poetry : 
 ```
-git clone
-cd textureCNN
+git clone https://github.com/selim2483/multispectral-textureCNN.git
+cd multispectral-textureCNN
 poetry install
 ```
 
