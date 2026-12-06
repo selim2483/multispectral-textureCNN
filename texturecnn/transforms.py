@@ -86,7 +86,7 @@ class NormalizeMinMax(torch.nn.Module):
 
 class PCATransform(torch.nn.Module):
     """PCA projection operator."""
-    def __init__(self, v: torch.Tensor, s: torch.Tensor,  mu: torch.Tensor):
+    def __init__(self, v: torch.Tensor, s: torch.Tensor, mu: torch.Tensor):
         super().__init__()
         self.v = v[:, :3]
         s = s / torch.sum(s ** 2).sqrt()
@@ -108,7 +108,7 @@ class SpectralPool(torch.nn.Module):
         return spectral_pool(x, self.nc_out)
     
 class BandSelector(torch.nn.Module):
-    """Selcts bands."""
+    """Selects bands."""
     def __init__(self, bands: Iterable[int]):
         super().__init__()
         self.bands = bands
